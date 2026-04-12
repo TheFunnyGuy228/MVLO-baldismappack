@@ -1,13 +1,13 @@
 <img width="2048" height="1024" alt="Title" src="https://github.com/user-attachments/assets/b1dec20b-9ce7-4cc0-b3c1-ce209f9aea81" />
-# MVLO-baldismappack
+## MVLO-baldismappack
 My NSMB-MVLO mod with custom maps and shit.
 Dont excpect frequent upds as i may take a long time to make one
 gaem is in open early acsess btw
 ooga booga
-#Original Game
+##Original Game
 original game by ipodtouch0218
 https://github.com/ipodtouch0218/NSMB-MarioVsLuigi
-# Default Controls
+## Default Controls
 | Action | Keyboard | Gamepad |
 | --- | --- | --- |
 | Movement | WASD / Arrow Keys | Left Analog / DPad |
@@ -18,7 +18,7 @@ https://github.com/ipodtouch0218/NSMB-MarioVsLuigi
 | Show Scoreboard | Tab | Select |
 | Pause | Escape | Start Button |
 | UI Confirm | Left Mouse / Enter / Z | A Button |
-#Opening in Unity Editor
+##Opening in Unity Editor
 no. Wilson lo siento.
 ## Original Content:
 * New Super Mario Bros.
